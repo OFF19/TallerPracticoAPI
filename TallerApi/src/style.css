@@ -1,0 +1,97 @@
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+
+:root {
+  font-family: 'Press Start 2P', system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.6;
+  font-weight: 400;
+
+  color-scheme: light;
+  color: #1f1f1f;
+  background-color: #f4f4f4;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+/* -------- BODY -------- */
+
+body {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+/* -------- TITULO -------- */
+
+h1 {
+  font-size: 2em;
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+/* -------- CONTENEDOR PRINCIPAL -------- */
+
+#app {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* -------- INPUT + BOTON -------- */
+
+#divEntrada {
+  display: flex;
+  gap: 120px;
+  margin-bottom: 30px;
+}
+
+input {
+  width: 620px;
+  padding: 12px;
+  font-size: 12px;
+  border-radius: 8px;
+  border: 2px solid #ddd;
+  font-family: inherit;
+}
+
+/* -------- BOTON -------- */
+
+button {
+  border-radius: 8px;
+  border: none;
+  padding: 12px 18px;
+  font-size: 12px;
+  font-family: inherit;
+  background-color: #ff3b3b;
+  color: white;
+  cursor: pointer;
+  transition: transform 0.2s, background-color 0.2s;
+}
+
+button:hover {
+  background-color: #d92f2f;
+  transform: scale(1.05);
+}
+
+/* -------- RESULTADO -------- */
+
+#divResultado {
+  margin-top: 20px;
+  text-align: center;
+  padding: 20px;
+  border-radius: 12px;
+  background: white;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  min-width: 300px;
+}
+
+/* -------- IMAGEN POKEMON -------- */
+
+#divResultado img {
+  width: 200px;
+  margin: 10px 0;
+}
